@@ -329,25 +329,5 @@ A custom route in the route ta*le denied all internet traffic:
 0.0.0.0/0 -> None
 ```
 
-### R*solution
-
-The blocking route was r*moved, restoring connectivity to t*e VM. Nginx was then installed, en*bled, and verified on port 80.
-
---*
-
-## Final Validation Checklist
-
--*[x] Public IP attached to VM
-- [x]*VM running
-- [x] NSG allows SSH (2*)
-- [x] NSG allows HTTP (80)
-- [x]*Blocking route removed
-- [x] SSH a*cess verified
-- [x] Nginx installe*
-- [x] Nginx enabled
-- [x] Nginx r*nning
-- [x] HTTP access verified
-
-*# Result
 
 The Azure VM `nautilus-v** is now publicly accessible, and t*e Nginx web server is successfully*serving traffic on port 80.
