@@ -22,16 +22,6 @@ In this lab, we will create an Azure Container Registry with the Basic pricing t
 
 Connect to the `azure-client` host and execute:
 
-```bash
-showcreds
-```
-
-Use the provided credentials to log in to Azure.
-
-```bash
-az login
-```
-
 Verify the active subscription:
 
 ```bash
@@ -57,7 +47,7 @@ RESOURCE_GROUP="<YOUR_RESOURCE_GROUP>"
 Set the registry name and location:
 
 ```bash
-ACR_NAME="nautilusacr582002208"
+ACR_NAME="YOUR_ACR_REPO_NAME"
 LOCATION="eastus"
 ```
 
@@ -119,7 +109,7 @@ docker images
 Log in to the newly created ACR:
 
 ```bash
-az acr login --name nautilusacr582002208
+az acr login --name "$ACR_NAME"
 ```
 
 This authenticates Docker with the Azure Container Registry.
